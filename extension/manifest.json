@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Instagram Following Exporter",
+  "version": "1.0.0",
+  "description": "Export Instagram followers or following to CSV using your current browser session.",
+  "permissions": ["cookies", "downloads", "tabs"],
+  "host_permissions": ["https://www.instagram.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Export Instagram Following",
+    "default_popup": "popup.html"
+  }
+}
